@@ -1,0 +1,8 @@
+Lexifina's arrangement of this repository (its layout, file headers, commit records, indexes and tools) is dedicated to the public domain under CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/
+
+The judgments are official texts of the courts of Barbados and of the Caribbean Court of Justice:
+
+- Barbados Law Courts judgments: published by the Barbados Judicial System free of charge for anyone to read at https://www.barbadoslawcourts.gov.bb/judgments/ (judgment pages and PDFs). The site states no licence for them.
+- Caribbean Court of Justice judgments: published by the Court free of charge at https://ccj.org/judgments-proceedings/judgments/. The Court states no licence for them.
+
+They are reproduced unchanged, as public court records, with the source named in each file and commit (`Source:`), for free, non-commercial public access. Protected matters are left out (see README).
