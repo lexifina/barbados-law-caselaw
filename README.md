@@ -1,4 +1,4 @@
-# Barbados: case law (private)
+# Barbados: case law
 
 Judgments of the courts of Barbados, one Markdown file and one commit per judgment, dated noon America/Barbados on
 the day of decision.
